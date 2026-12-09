@@ -79,18 +79,12 @@ Everything profiled for Concord is published on APIs.io rather than in this repo
 - [Concord Automated Template API](https://apis.io/apis/concord-com/concord-com-automated-template-api/) — Once you have created an automated template in Concord, you can then create and customize contracts to send out for collaboration and signature. You can…
 - [Concord Clause Library API](https://apis.io/apis/concord-com/concord-com-clause-library-api/) — Clause library related API
 - [Concord Custom Branding API](https://apis.io/apis/concord-com/concord-com-custom-branding-api/) — Custom branding related API
-- [Concord Events API](https://apis.io/apis/concord-com/concord-com-events-api/) — Events related API
-- [Concord Folders API](https://apis.io/apis/concord-com/concord-com-folders-api/) — Folders related API
-- [Concord Organization API](https://apis.io/apis/concord-com/concord-com-organization-api/) — Organization related API
 - [Concord Organization Groups API](https://apis.io/apis/concord-com/concord-com-organization-groups-api/) — Organization groups related API
 - [Concord Organization invitation API](https://apis.io/apis/concord-com/concord-com-organization-invitation-api/) — Organization invitation related API
 - [Concord Organization Members API](https://apis.io/apis/concord-com/concord-com-organization-members-api/) — Organization members related API
 - [Concord Report API](https://apis.io/apis/concord-com/concord-com-report-api/) — Report related API
-- [Concord Signature API](https://apis.io/apis/concord-com/concord-com-signature-api/) — Signature configuration related endpoints like auto-request and signature slots configuration. You can, for instance, add/remove slots, update their…
-- [Concord Tags API](https://apis.io/apis/concord-com/concord-com-tags-api/) — Tags related API
 - [Concord User API](https://apis.io/apis/concord-com/concord-com-user-api/) — User related API
 - [Concord User integrations API](https://apis.io/apis/concord-com/concord-com-user-integrations-api/) — The User integrations API from Concord — 1 operation(s) for user integrations.
-- [Concord Webhooks (Outbound Events)](https://apis.io/apis/concord-com/concord-com-webhooks-api/) — Events sent by Concord to your custom URL.
 - [Concord Agents API](https://apis.io/apis/concord-com/concord-com-agents-api/) — The agents API from Concord, for agents.
 - [Concord AI API](https://apis.io/apis/concord-com/concord-com-ai-api/) — AI runs and the assistant — ask the assistant a question, start a run of AI work, attach to its event stream, read its events and stop it. A program reaches…
 - [Concord Analytics API](https://apis.io/apis/concord-com/concord-com-analytics-api/) — The analytics API from Concord, for analytics.
@@ -149,6 +143,12 @@ Everything profiled for Concord is published on APIs.io rather than in this repo
 - [Concord Users API](https://apis.io/apis/concord-com/concord-com-users-api/) — Users — organization members and self-service profile.
 - [Concord Workflows API](https://apis.io/apis/concord-com/concord-com-workflows-api/) — Workflows — automation rules, custom events and escalation chains.
 - [Concord Workspaces API](https://apis.io/apis/concord-com/concord-com-workspaces-api/) — Workspaces — the workspace containers within an organization.
+- [Concord Events API](https://apis.io/apis/concord-com/concord-com-events-api/) — Events — business-event queries over the organization's activity stream.
+- [Concord Folders API](https://apis.io/apis/concord-com/concord-com-folders-api/) — Folders — the agreement organization hierarchy.
+- [Concord Organization API](https://apis.io/apis/concord-com/concord-com-organization-api/) — Organization — profile, branding, roles and signatories.
+- [Concord Signature API](https://apis.io/apis/concord-com/concord-com-signature-api/) — Signature requests — signing ceremonies, providers and assigned signers.
+- [Concord Tags API](https://apis.io/apis/concord-com/concord-com-tags-api/) — Tags — organizational labels for agreements and resources.
+- [Concord Webhooks API](https://apis.io/apis/concord-com/concord-com-webhooks-api/) — The Webhooks API from Concord — 0 operation(s) for webhooks.
 
 ### Published properties
 
@@ -172,36 +172,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Concord Agentic Access](https://apis.io/agentic-access/concord-com/concord-com-agentic-access/)
 
-#### JSON Schema (51)
+#### JSON Schema (142)
 
 The data models the API reads and writes.
 
+- [AgentAuthorship](https://apis.io/schemas/concord-com/concord-com-agent-authorship/)
+- [AgentCommentFinding](https://apis.io/schemas/concord-com/concord-com-agent-comment-finding/)
+- [AgentRun](https://apis.io/schemas/concord-com/concord-com-agent-run/)
+- [AgentVersionCoverage](https://apis.io/schemas/concord-com/concord-com-agent-version-coverage/)
+- [Agreement](https://apis.io/schemas/concord-com/concord-com-agreement/)
 - [AgreementListDto](https://apis.io/schemas/concord-com/concord-com-agreement-list-dto/)
+- [AgreementReplacementCopy](https://apis.io/schemas/concord-com/concord-com-agreement-replacement-copy/)
 - [AgreementUid](https://apis.io/schemas/concord-com/concord-com-agreement-uid/)
-- [CreateReportDto](https://apis.io/schemas/concord-com/concord-com-create-report-dto/)
-- [Createafolderrequest](https://apis.io/schemas/concord-com/concord-com-createafolderrequest/)
-- [Createatemporarylogoresponse](https://apis.io/schemas/concord-com/concord-com-createatemporarylogoresponse/)
-- [Createclauseresponse1](https://apis.io/schemas/concord-com/concord-com-createclauseresponse1/)
-- [CustomEmailSender](https://apis.io/schemas/concord-com/concord-com-custom-email-sender/)
-- [Enablerequest](https://apis.io/schemas/concord-com/concord-com-enablerequest/)
-- [FieldListGetDto](https://apis.io/schemas/concord-com/concord-com-field-list-get-dto/)
-- [FolderDto](https://apis.io/schemas/concord-com/concord-com-folder-dto/)
-- [FolderTreeDto](https://apis.io/schemas/concord-com/concord-com-folder-tree-dto/)
-- [FolderUpdateDto](https://apis.io/schemas/concord-com/concord-com-folder-update-dto/)
-- [FullOrganizationDto](https://apis.io/schemas/concord-com/concord-com-full-organization-dto/)
-- [GetBrandingSettingsresponse](https://apis.io/schemas/concord-com/concord-com-get-branding-settingsresponse/)
-- [GetInformationresponse](https://apis.io/schemas/concord-com/concord-com-get-informationresponse/)
-- [GetListactiveclausesresponse](https://apis.io/schemas/concord-com/concord-com-get-listactiveclausesresponse/)
-- [GetListallTagsresponse](https://apis.io/schemas/concord-com/concord-com-get-listall-tagsresponse/)
-- [GetListallorganizationeventsresponse](https://apis.io/schemas/concord-com/concord-com-get-listallorganizationeventsresponse/)
-- [GetOrganizationClauseDto](https://apis.io/schemas/concord-com/concord-com-get-organization-clause-dto/)
-- [GetSummaryresponse](https://apis.io/schemas/concord-com/concord-com-get-summaryresponse/)
-- [Getsummaryendclauseresponse](https://apis.io/schemas/concord-com/concord-com-getsummaryendclauseresponse/)
-- [Getsummarylastendclauseresponse](https://apis.io/schemas/concord-com/concord-com-getsummarylastendclauseresponse/)
-- [IdDto](https://apis.io/schemas/concord-com/concord-com-id-dto/)
-- [Invitenewuserrequest](https://apis.io/schemas/concord-com/concord-com-invitenewuserrequest/)
-- [Invitenewuserresponse](https://apis.io/schemas/concord-com/concord-com-invitenewuserresponse/)
-- …and 26 more published on APIs.io
+- [AgreementVersionContent](https://apis.io/schemas/concord-com/concord-com-agreement-version-content/)
+- [AnswerDocument](https://apis.io/schemas/concord-com/concord-com-answer-document/)
+- [AnswerTextRange](https://apis.io/schemas/concord-com/concord-com-answer-text-range/)
+- [ApiKeyResponse](https://apis.io/schemas/concord-com/concord-com-api-key-response/)
+- [ApiKeyWithSecretResponse](https://apis.io/schemas/concord-com/concord-com-api-key-with-secret-response/)
+- [ApprovalActions](https://apis.io/schemas/concord-com/concord-com-approval-actions/)
+- [ApprovalDeviationFacet](https://apis.io/schemas/concord-com/concord-com-approval-deviation-facet/)
+- [ApprovalStep](https://apis.io/schemas/concord-com/concord-com-approval-step/)
+- [BulkSend](https://apis.io/schemas/concord-com/concord-com-bulk-send/)
+- [BulkSendColumn](https://apis.io/schemas/concord-com/concord-com-bulk-send-column/)
+- [BulkSendCounts](https://apis.io/schemas/concord-com/concord-com-bulk-send-counts/)
+- [BulkSendPerson](https://apis.io/schemas/concord-com/concord-com-bulk-send-person/)
+- [BulkSendSourceRef](https://apis.io/schemas/concord-com/concord-com-bulk-send-source-ref/)
+- [ClientEnvironment](https://apis.io/schemas/concord-com/concord-com-client-environment/)
+- [CommentAnchorSelector](https://apis.io/schemas/concord-com/concord-com-comment-anchor-selector/)
+- [CompletedUploadList](https://apis.io/schemas/concord-com/concord-com-completed-upload-list/)
+- [CounterpartyActions](https://apis.io/schemas/concord-com/concord-com-counterparty-actions/)
+- …and 117 more published on APIs.io
 
 #### JSON-LD (1)
 
